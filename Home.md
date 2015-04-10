@@ -18,6 +18,7 @@ Set of classes inherited from android.widget.TextView with additional capabilite
 * [ContentView](ContentView) - interface for implement callbacks for [TextLayout](TextLayout) and contains inner class [Options](ContentViewOptions) - calculating/rendering configurable parameters
 * [ContentView.Options](ContentViewOptions) - configurable paramters for widgets, that implements [ContentView](ContentView) interface
 * [MultiColumnTextViewEx](MultiColumnTextViewEx) - see class name. AFAIR, this class has good example of [TextLayout](TextLayout) _complex layout calculating_ capability.
+* [HyphenLineBreaker](HyphenLineBreaker) - implementation of [LineBreaker](LineBreaker) with support hypenation using precalculated patterns
 
 # Frequently Asked Questions
 **none yet**
